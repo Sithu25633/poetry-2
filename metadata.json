@@ -1,0 +1,10 @@
+
+{
+  "name": "Mage Manika - Private Romantic Hub",
+  "description": "A private, encrypted romantic memory app featuring photo/video storage, love letters, a relationship counter, and Gemini-powered romantic assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "notification"
+  ]
+}
